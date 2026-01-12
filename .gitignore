@@ -1,0 +1,5 @@
+# stores list of files and folders that does need to be uploaded to git
+node_modules
+packages-lock.json
+
+.env
